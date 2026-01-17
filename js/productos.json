@@ -1,0 +1,154 @@
+[
+    {
+     "id":"camisa-01",  
+     "titulo":"camisa del primo",
+     "imagen":"./img/094CJ-08X-010-1-940679_1.avif",
+     "categoria":{
+        "nombre":"Camisas",
+        "id": "camisas"
+     },
+     "precio": 80.000
+    },
+    {
+        "id":"camisa-02",  
+        "titulo":"camisa brawl start blanca",
+        "imagen":"./img/00722749251-e1.jpg",
+        "categoria":{
+           "nombre":"Camisas",
+           "id": "camisas"
+        },
+        "precio": 80.000
+    },
+
+    {
+        "id":"camisa-03",
+        "titulo":"camisa de brawl start negra",
+        "imagen":"./img/01017741821-A1.webp",
+        "categoria":{
+            "nombre":"Camisas",
+            "id":"camisas"
+        },
+        "precio":85.000
+    },
+    {
+        "id":"camisa-04",
+        "titulo":"camisa brawl start beige",
+        "imagen":"./img/F28bSLyXwBcZsiw.jpg",
+        "categoria":{
+            "nombre":"Camisas",
+            "id":"camisas"
+        },
+        "precio":85.000
+    },
+    {
+        "id":"camisa-05",
+        "titulo":"camisa brawl start black",
+        "imagen":"./img/SAB0067055001S105_det_5_11090158.avif",
+        "categoria":{
+            "nombre":"Camisas",
+            "id":"camisas"
+        },
+        "precio":85.000
+    },
+
+    {
+        "id":"peluche-01",
+         "titulo":"peluche del primo",
+         "imagen":"./img/51E4kl9kBLL._AC_UF894,1000_QL80_.jpg",
+         "categoria":{
+            "nombre":"peluches",
+            "id":"peluches"
+         },
+         "precio":45.000
+    },
+    {
+        "id":"peluche-02",
+        "titulo":"peluche de spike",
+        "imagen":"./img/61xtRv13GCL._AC_UF1000,1000_QL80_.jpg",
+        "categoria":{
+            "nombre":"peluches",
+            "id":"peluches"
+        },
+        "precio":45.000
+    },
+    {
+        "id":"peluche-03",
+        "titulo":"peluche de crow",
+        "imagen":"./img/crow_brawl_stars_plush_001.jpg",
+         "categoria":{
+            "nombre":"peluches",
+            "id":"peluches"
+         },
+         "precio":40.000
+    },
+    {
+        "id":"peluche-04",
+        "titulo":"peluche de leon ",
+        "imagen":"./img/S5435502d485a42c4915b8835c8b52205C.avif",
+         "categoria":{
+            "nombre":"peluches",
+            "id":"peluches"
+         },
+         "precio":45.000
+    },
+    {
+        "id":"peluche-05",
+        "titulo":"peluche de rico",
+        "imagen":"./img/x_yoto65329.jpg",
+         "categoria":{
+            "nombre":"peluches",
+            "id":"peluches"
+         },
+         "precio":40.000
+    },
+    {
+       "id":"termo-01",
+        "titulo":"termo de brawl start naranja ",
+        "imagen":"./img/9c29fea9fb09074312906b099acc8f12c8e416f1.png",
+         "categoria":{
+            "nombre":"termos",
+            "id":"termos"
+         },
+         "precio":50.000 
+    },
+    {
+      "id":"termo-02",
+        "titulo":"stanley de brawl strat ",
+        "imagen":"./img/images.jpeg",
+         "categoria":{
+            "nombre":"termos",
+            "id":"termos"
+         },
+         "precio":60.000
+    },
+    {
+        "id":"termo-03",
+        "titulo":"termo de brawl start celeste",
+        "imagen":"./img/LilfantStainlessCapsuleOne-touchTumbler400ml-BrawlStars-03_1024x1024.webp",
+         "categoria":{
+            "nombre":"termos",
+            "id":"termos"
+         },
+         "precio":50.000
+    },
+    {
+        "id":"termo-04",
+        "titulo":"termo de brawl start amarillo",
+        "imagen":"./img/s-l400 (1).jpg",
+         "categoria":{
+            "nombre":"termos",
+            "id":"termos"
+         },
+         "precio":50.000
+    },
+    {
+        "id":"termo-05",
+        "titulo":"termo de brawl start negro",
+        "imagen":"./img/s-l400.jpg",
+         "categoria":{
+            "nombre":"termos",
+            "id":"termos"
+         },
+         "precio":55.000
+    }
+]
